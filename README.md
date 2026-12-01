@@ -3,6 +3,12 @@
 
 Companion code and data for the OrganoSat post-flight evaluation paper.  https://doi.org/10.5281/zenodo.20827134
 
+**Start here**
+
+- [Read the paper (PDF)](OrganoSat_Post_Flight_Evaluation_Zenodo.pdf)
+- [Permanent archive on Zenodo: paper, code and flight logs](https://doi.org/10.5281/zenodo.20827134)
+- [Follow-up study: code and data](https://doi.org/10.5281/zenodo.22800620)
+
 Code and data for the OrganoSat habitability classifier. The decision
 tree is trained in Python on synthetic environment data then exported as a
 C function that runs on the ESP32 in the CanSat firmware. The flight logs from
